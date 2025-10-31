@@ -1,0 +1,12 @@
+# Dependencias
+node_modules/
+package-lock.json
+
+# Archivos de build
+dist/
+
+# Archivos de entorno
+.env
+
+# Archivos del sistema
+.DS_Store
